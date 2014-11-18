@@ -5,7 +5,7 @@ config.ini
 To set up your songs you need to head to the section of config.ini that says the following.
 
 > [SongDirectories]  
-> .. yadda yadda `
+> .. yadda yadda
 
 Lines below the _[SongDirectories]_ header have the following structure:
 
