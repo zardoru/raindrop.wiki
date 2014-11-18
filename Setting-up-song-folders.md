@@ -1,6 +1,7 @@
 raindrop is able to handle several file formats. osu!mania, BMS/PMS, Stepmania (3.9), O2Jam (ojn/ojm) and Feel The Beats.
 
-*** config.ini ***
+config.ini
+=====
 To set up your songs you need to head to the section of config.ini that says the following.
 
 > [SongDirectories]  
