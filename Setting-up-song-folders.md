@@ -1,4 +1,4 @@
-raindrop is able to handle several file formats. osu!mania, BMS/PMS, Stepmania (3.9), O2Jam (ojn/ojm) and Feel The Beats.
+raindrop is able to handle several file formats. osu!mania, BMS/PMS, BMSON, Stepmania (3.9), O2Jam (ojn/ojm) and Feel The Beats.
 
 config.ini
 =====
