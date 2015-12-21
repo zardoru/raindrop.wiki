@@ -11,7 +11,7 @@ Currently the game comes bundled with 7 different skins:
 To set your skin of choice, open `config.ini` and find the line `Skin = `, which should be placed under the `[Global]` tag.  
 You want to set `Skin = foldername`, where "foldername" is the exact name of the folder of the skin you want to use.  
 If a skin does not support a certain amount of keys, it will revert back to Default.  
-Also be aware that not all skins support "upscroll". If a skin does not support upscroll, it will look very broken. (It will NOT revert back to Default).
+Also be aware that not all skins support "upscroll". If a skin does not support upscroll, it will look very broken. (It will NOT revert back to Default).  
 Here is a preview of each bundled skin's play screen.
 
 # Default
