@@ -1,0 +1,51 @@
+The config file is long and "somewhat" organised, but not optimal not definitely not self-explanatory.  
+Keep in mind that 0 means OFF and 1 means ON. "n" or "x" means any number.  
+Here is an explanation of every single item in the config file:
+
+### [Global]  
+`Skin = foldername` Set your skin. Change the value "foldername" to the foldername of your skin found in /GameData/Skins/  
+`Widescreen = 0/1/2` 0 makes the game 4:3, 1 makes the game 16:9 and 2 makes the game 16:10.  
+`WindowWidth = x` Width of the game in pixels, if 0 or blank, it will use your monitor resolution.  
+`WindowHeight = x` Height of the game in pixels, if 0 or blank, it will use your monitor resolution.  
+`Fullscreen = 0/1` Fullscreen mode. Not borderless.  
+`VideoFlush = 0/1`  
+`VSync = 0/1` Turns VSync on, limiting FPS to 60 but with significant input delay.  
+`ControllerNumber = x` Change x to the controller you want to use. Usually you only need to set it to 1.  
+`VSRGEnabled = 0/1` Enables "VSRG" mode (aka falling notes). VSRG is short for vertically scrolling rhythm game.  
+`dotcurEnabled = 0/1` Enable dotCur mode. Leftovers from the time the game was titled dotCur and had a Cytus mode.  
+`AudioCompensation = 0/1`  
+`InterpolateTime = 0/1`  
+`UseAudioCompensationKeysounds = 0/1`  
+`UseAudioCompensationNonKeysounded = 0/1`  
+`AlwaysUseRaindropMechanics = 0/1` Force standardized scoring for all charts of any format. This is implemented because o2jam charts will get a unique scoring method akin to o2jam. Enabling this forces it to use the regular scoring method.  
+`AlwaysUseRidiculousTiming = 0/1` Super strict timing, akin to GAMBOL mode.  
+`ErrorTolerance = x`  
+`Offset7K = x` Offsets the NOTES for osu!mania charts.  
+`DisableHitsounds = 0/1` Disables sounds, only works for osu!mania charts.  
+`Preload = 0/1` 0 makes the game load your directories after starting the game. This means you can play songs whilst waiting for others to load. Setting it to 1 means the game will load all songs before starting.   
+`DefaultJudgeRank = 1~4` Set timing, 1 is the easiest, 4 is the strictest.  
+`DisableBGA = 0/1` Disables BGA for BMS.  
+`KeyProfilen = profile` Set which profile nkeys mode uses.  
+`Keys = ` Left unused.  
+`OffsetKeysounded = x` Set offset for keysounds in seconds (Decimals allowed).  
+`JudgeOffsetMS = x` Set judge offset in milliseconds.  
+
+### [SystemKeys]
+`key = function` Set which key shall trigger which function.  
+
+### [Keys7K]
+`key = n` Set which key (or keycode) shall trigger which in-game key during play.  
+
+### [ProfilenK]
+`Keys = x` Set which keys apply for which profile. E.g. Keys = 1,2,3 for [Profile3K]
+
+### [Audio]
+`Compress = 0/1` Compresses audio  
+`Normalize = 0/1` Normalizes audio  
+`UseWasapi = 0/1` Enables WASAPI. This greatly reduces sound latency. Only works if your sound card is set to 44100 Hz mode.  
+`UseThreadedDecoder = 0/1`  
+`UseHighLatency = 0/1`  
+`WasapiDontUseExclusiveMode = 0/1` Exclusive mode means the game will hoard your sound card. No other applications can use your sound card, making them unable to give off sound. Enabling this will turn it off exclusive mode, allowing other applications to use the sound card too. 
+
+### [SongDirectories]
+`title = directory` Add directories raindrop looks for songs in. Both values "title" and "directory" can be changes. "title" is the title of the folder displayed on the song wheel, whilst "directory" is where the folder is located on your PC.
