@@ -1,4 +1,6 @@
 The config file is long and "somewhat" organised, but not optimal not definitely not self-explanatory.  
+Some of these are also explained in game_readme.txt.  
+If you don't know how to open .ini files, any text editor should work, such as Notepad.  
 Keep in mind that 0 means OFF and 1 means ON. "n" or "x" means any number.  
 Here is an explanation of every single item in the config file:
 
@@ -8,18 +10,18 @@ Here is an explanation of every single item in the config file:
 `WindowWidth = x` Width of the game in pixels, if 0 or blank, it will use your monitor resolution.  
 `WindowHeight = x` Height of the game in pixels, if 0 or blank, it will use your monitor resolution.  
 `Fullscreen = 0/1` Fullscreen mode. Not borderless.  
-`VideoFlush = 0/1`  
+`VideoFlush = 0/1` Finish all OpenGL commands before swapping  
 `VSync = 0/1` Turns VSync on, limiting FPS to 60 but with significant input delay.  
 `ControllerNumber = x` Change x to the controller you want to use. Usually you only need to set it to 1.  
 `VSRGEnabled = 0/1` Enables "VSRG" mode (aka falling notes). VSRG is short for vertically scrolling rhythm game.  
 `dotcurEnabled = 0/1` Enable dotCur mode. Leftovers from the time the game was titled dotCur and had a Cytus mode.  
-`AudioCompensation = 0/1`  
-`InterpolateTime = 0/1`  
-`UseAudioCompensationKeysounds = 0/1`  
-`UseAudioCompensationNonKeysounded = 0/1`  
+`AudioCompensation = 0/1` Try to automatically sync charts.  
+`InterpolateTime = 0/1` When using a song with streamed music rather than samples, when enabled, tries to interpolate between audio frames rather than staying 100% on sync with the music.  
+`UseAudioCompensationKeysounds = 0/1` Applies audio latency compensation to keysounded charts. Only when AudioCompensation is enabled!   
+`UseAudioCompensationNonKeysounded = 0/1` Applies audio latency compensation to non keysounded charts. Only when AudioCompensation is enabled!   
 `AlwaysUseRaindropMechanics = 0/1` Force standardized scoring for all charts of any format. This is implemented because o2jam charts will get a unique scoring method akin to o2jam. Enabling this forces it to use the regular scoring method.  
 `AlwaysUseRidiculousTiming = 0/1` Super strict timing, akin to GAMBOL mode.  
-`ErrorTolerance = x`  
+`ErrorTolerance = x` Sets how much InterpolateTime can desync with. Measured in milliseconds. 
 `Offset7K = x` Offsets the NOTES for osu!mania charts.  
 `DisableHitsounds = 0/1` Disables sounds, only works for osu!mania charts.  
 `Preload = 0/1` 0 makes the game load your directories after starting the game. This means you can play songs whilst waiting for others to load. Setting it to 1 means the game will load all songs before starting.   
@@ -40,11 +42,11 @@ Here is an explanation of every single item in the config file:
 `Keys = x` Set which keys apply for which profile. E.g. Keys = 1,2,3 for [Profile3K]
 
 ### [Audio]
-`Compress = 0/1` Compresses audio  
-`Normalize = 0/1` Normalizes audio  
+`Compress = ` Unused   
+`Normalize = ` Unused  
 `UseWasapi = 0/1` Enables WASAPI. This greatly reduces sound latency. Only works if your sound card is set to 44100 Hz mode.  
-`UseThreadedDecoder = 0/1`  
-`UseHighLatency = 0/1`  
+`UseThreadedDecoder = 0/1` When decoding audio, use a separate thread instead of the main thread.  
+`UseHighLatency = 0/1` Uses high latency values provided by portaudio rather than the low latency values. Mostly useful with ALSA (linux)   
 `WasapiDontUseExclusiveMode = 0/1` Exclusive mode means the game will hoard your sound card. No other applications can use your sound card, making them unable to give off sound. Enabling this will turn it off exclusive mode, allowing other applications to use the sound card too. 
 
 ### [SongDirectories]
