@@ -1,5 +1,5 @@
 The config file is long and "somewhat" organised, but not optimal not definitely not self-explanatory.  
-Some of these are also explained in game_readme.txt.  
+Some of these are also explained in `game_readme.txt`.  
 If you don't know how to open .ini files, any text editor should work, such as Notepad.  
 Keep in mind that 0 means OFF and 1 means ON. "n" or "x" means any number.  
 Here is an explanation of every single item in the config file:
