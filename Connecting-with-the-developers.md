@@ -17,3 +17,9 @@ There are many options for IRC clients, but two easy-to-use options are:
 
 If you wonder who to approach about the game, you want to talk to either Agka/LunarDragon or Dolphin/Dolphib, but other users in the channel may be able to answer your questions!  
 For more technical questions, you should approach Agka/LunarDragon.  
+
+###Discord
+We also hang out in the English BMS Chat on Discord.  
+Discord is web-based with a client available if you want.  
+You would want to approach the same people as you would using IRC.  
+You can join the server via this link: https://discord.gg/0lUN07Rj1O8Sdctv
