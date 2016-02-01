@@ -46,4 +46,4 @@ If you are typing in the key codes into `config.ini` whilst the Input Test Scree
 ### Controllers that are confirmed to be functional:
 * DJDAO POP ASC
 
-If you have the ability to confirm any more controllers, please tell us on Twitter [@RaindropRhythm](https://twitter.com/RaindropRhythm) or via Email: **roaldset@gmail.com**
+If you have the ability to confirm any more controllers, please tell us on Twitter [@RaindropRhythm](https://twitter.com/RaindropRhythm)!
