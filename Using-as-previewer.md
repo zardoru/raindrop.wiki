@@ -1,4 +1,5 @@
-If you need a previewer, you can use raindrop as one and integrate it with iBMSC.
+If you need a previewer, you can use raindrop as one and integrate it with your BMS editor.
+The following steps are for iBMSC, but should apply for BMSE too.
 
 First step
 =====
