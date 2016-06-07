@@ -11,10 +11,10 @@ Click "Add" and set *Path* to wherever your raindrop exe file is.
 
 For each box, put in the following:  
 **Play from beginning**
->-p -i "<filename>" -A  
+>-p -i "\<filename\>" -A  
 
 **Play from current measure**
->-p -i "<filename>" -m <measure> -A  
+>-p -i "\<filename\>" -m \<measure\> -A  
 
 **Stop**
 >-S  
