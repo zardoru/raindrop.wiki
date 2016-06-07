@@ -30,10 +30,10 @@ Here is an explanation of every single item in the config file:
 `KeyProfilen = profile` Set which profile nkeys mode uses.  
 `Keys = ` Left unused.  
 `OffsetKeysounded = x` Set offset for keysounds in seconds (Decimals allowed).  
-`OffsetNonKeysounded = x` Set offset for non-keysounded charts in seconds (Decimals allowed).
-`DisableKeysounds = 0/1` Whether you want your BMS files to use keysounds as feedback, otherwise rendered as the BGM track.
-`NoFileGrouping = 0/1` Whether chart files can be grouped. (Requires database regen)
-`SeparateBySubtitle = 0/1` Whether the charts are separated when different subtitles are detected. (Requires database regen)
+`OffsetNonKeysounded = x` Set offset for non-keysounded charts in seconds (Decimals allowed).  
+`DisableKeysounds = 0/1` Whether you want your BMS files to use keysounds as feedback, otherwise rendered as the BGM track.  
+`NoFileGrouping = 0/1` Whether chart files can be grouped. (Requires database regen)  
+`SeparateBySubtitle = 0/1` Whether the charts are separated when different subtitles are detected. (Requires database regen)  
 `JudgeOffsetMS = x` Set judge offset in milliseconds.  
 
 ### [SystemKeys]
@@ -49,23 +49,23 @@ Here is an explanation of every single item in the config file:
 `UseWasapi = 0/1` Enables WASAPI. This greatly reduces sound latency. Only works if your sound card is set to 44100 Hz mode.  
 `UseThreadedDecoder = 0/1` When decoding audio, use a separate thread instead of the main thread.  
 `UseHighLatency = 0/1` Uses high latency values provided by portaudio rather than the low latency values. Mostly useful with ALSA (linux)   
-`RequestedLatency = x` The nominal latency you want to ask from the system (in seconds). May differ from real latency. 
-`WasapiUseSharedMode = 0/1` Exclusive mode means the game will hoard your sound card. No other applications can use your sound card, making them unable to give off sound. Enabling this will turn it off exclusive mode, allowing other applications to use the sound card too. 
+`RequestedLatency = x` The nominal latency you want to ask from the system (in seconds). May differ from real latency.  
+`WasapiUseSharedMode = 0/1` Exclusive mode means the game will hoard your sound card. No other applications can use your sound card, making them unable to give off sound. Enabling this will turn it off exclusive mode, allowing other applications to use the sound card too.  
 
 ### [SongDirectories]
-`title = directory` Add directories raindrop looks for songs in. Both values "title" and "directory" can be changes. "title" is the title of the folder displayed on the song wheel, whilst "directory" is where the folder is located on your PC.
+`title = directory` Add directories raindrop looks for songs in. Both values "title" and "directory" can be changes. "title" is the title of the folder displayed on the song wheel, whilst "directory" is where the folder is located on your PC.  
 
 ### [Debug]
-In this section you can enable and disable debug messages. Useless for most users.
+In this section you can enable and disable debug messages. Useless for most users.  
 
 ### [NPS]
-This section contains NPS graph generation settings.
-`IntervalTime = x` The time to use for each point of the graph.
-`PeakMargin = x` How much from the peak NPS should you have of extra space vertically (factor)
-`GraphHeight = x` Height of the NPS graph.
-`GraphYOffs = x` Offset in Y coordinates of the graph.
-`GraphXOffs = x` Offset in X coordinates of the graph.
-`Width = x` Width of the NPS graph.
-`TextXOffs = x` Offset in X coordinates of the title.
-`TextYOffs = x` Offset in Y coordinates of the title.
-`YAxisMarkers = x` How many horizontal lines to draw on the graph with the NPS value on them.
+This section contains NPS graph generation settings.  
+`IntervalTime = x` The time to use for each point of the graph.  
+`PeakMargin = x` How much from the peak NPS should you have of extra space vertically (factor)  
+`GraphHeight = x` Height of the NPS graph.  
+`GraphYOffs = x` Offset in Y coordinates of the graph.  
+`GraphXOffs = x` Offset in X coordinates of the graph.  
+`Width = x` Width of the NPS graph.  
+`TextXOffs = x` Offset in X coordinates of the title.  
+`TextYOffs = x` Offset in Y coordinates of the title.  
+`YAxisMarkers = x` How many horizontal lines to draw on the graph with the NPS value on them.  
