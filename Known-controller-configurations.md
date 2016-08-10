@@ -23,3 +23,17 @@
 * TT R: 1013
 * Start: 1010
 * Select: 1009
+
+# DJDAO pop'n music ASC
+
+* Button1: 1001
+* Button2: 1002
+* Button3: 1008
+* Button4: 1003
+* Button5: 1007
+* Button6: 1004
+* Button7: 1006
+* Button8: 1014
+* Button9: 1005
+* Start: 1010
+* Select: 1009
