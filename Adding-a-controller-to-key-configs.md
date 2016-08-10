@@ -43,7 +43,4 @@ Keep in mind you can not set a single button to trigger several keys. (e.g. `110
 
 If you are typing in the key codes into `config.ini` whilst the Input Test Screen is open, **make sure to save AFTER you have closed the client. The client overwrites the config to whatever it opened it as when you close it, meaning your key binds will reset.**
 
-### Controllers that are confirmed to be functional:
-* DJDAO POP ASC
-
 If you have the ability to confirm any more controllers, please tell us on Twitter [@RaindropRhythm](https://twitter.com/RaindropRhythm)!
