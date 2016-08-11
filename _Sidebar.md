@@ -7,8 +7,22 @@ Configuration
     * [[WASAPI|Setting up WASAPI shared mode (windows)]]
 * [[Included skins|Skins]]
 
+Skinning
+=====
+* Overview
+* The fallback system
+* Scripting entry points
+* The noteskin system
+* Texture parameters
+* TTF and Bitmap fonts
+
 Scripting
 =====
+* Overview
+* Global scripts and fallback
+    * CSV texture atlases
+    * Frame interpolator
+* Default animation system
 * Scene Environments
 * Transformations
 * Object2D
@@ -18,3 +32,4 @@ Scripting
 * ScoreKeeper7K
 * Song objects
 * The Gameplay7K screen
+* Custom screens
